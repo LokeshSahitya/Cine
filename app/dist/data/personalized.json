@@ -1,0 +1,745 @@
+{
+  "sci_fi_fan": [
+    {
+      "id": 36,
+      "title": "Alien",
+      "similarity_score": 0.336,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_36.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_36.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Horror, Sci-Fi genre.",
+      "release_date": "1979-05-25",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Terminator 2: Judgment Day",
+      "similarity_score": 0.315,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_45.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_45.jpg",
+      "vote_average": 8.6,
+      "overview": "An acclaimed film in the Action, Sci-Fi genre.",
+      "release_date": "1991-07-03",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Interstellar",
+      "similarity_score": 0.247,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_3.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_3.jpg",
+      "vote_average": 8.7,
+      "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "release_date": "2014-11-07",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Black Panther",
+      "similarity_score": 0.226,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_22.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_22.jpg",
+      "vote_average": 7.3,
+      "overview": "An acclaimed film in the Action, Adventure, Sci-Fi genre.",
+      "release_date": "2018-02-16",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Dune: Part One",
+      "similarity_score": 0.178,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_12.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_12.jpg",
+      "vote_average": 8.0,
+      "overview": "A noble family becomes embroiled in a war for control over the galaxy's most valuable asset while its heir becomes troubled by visions of a dark futur...",
+      "release_date": "2021-10-22",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Arrival",
+      "similarity_score": 0.159,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_24.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_24.jpg",
+      "vote_average": 7.9,
+      "overview": "An acclaimed film in the Drama, Sci-Fi genre.",
+      "release_date": "2016-11-11",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Blade Runner 2049",
+      "similarity_score": 0.142,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_11.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_11.jpg",
+      "vote_average": 8.0,
+      "overview": "Young Blade Runner K's discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard.",
+      "release_date": "2017-10-06",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 34,
+      "title": "The Prestige",
+      "similarity_score": 0.141,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_34.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_34.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Drama, Mystery, Sci-Fi genre.",
+      "release_date": "2006-10-20",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Back to the Future",
+      "similarity_score": 0.138,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_31.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_31.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Adventure, Comedy, Sci-Fi genre.",
+      "release_date": "1985-07-03",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Inception",
+      "similarity_score": 0.105,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_1.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_1.jpg",
+      "vote_average": 8.4,
+      "overview": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E....",
+      "release_date": "2010-07-16",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ]
+    }
+  ],
+  "action_lover": [
+    {
+      "id": 39,
+      "title": "Raiders of the Lost Ark",
+      "similarity_score": 0.379,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_39.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_39.jpg",
+      "vote_average": 8.4,
+      "overview": "An acclaimed film in the Action, Adventure genre.",
+      "release_date": "1981-06-12",
+      "genres": [
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Gladiator",
+      "similarity_score": 0.276,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_33.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_33.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Action, Adventure, Drama genre.",
+      "release_date": "2000-05-05",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Black Panther",
+      "similarity_score": 0.266,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_22.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_22.jpg",
+      "vote_average": 7.3,
+      "overview": "An acclaimed film in the Action, Adventure, Sci-Fi genre.",
+      "release_date": "2018-02-16",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Avengers: Endgame",
+      "similarity_score": 0.257,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_26.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_26.jpg",
+      "vote_average": 8.4,
+      "overview": "An acclaimed film in the Action, Adventure, Drama genre.",
+      "release_date": "2019-04-26",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Mad Max: Fury Road",
+      "similarity_score": 0.203,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_15.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_15.jpg",
+      "vote_average": 8.1,
+      "overview": "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners.",
+      "release_date": "2015-05-15",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Everything Everywhere All at Once",
+      "similarity_score": 0.189,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_19.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_19.jpg",
+      "vote_average": 7.9,
+      "overview": "A middle-aged Chinese immigrant is swept up into an insane adventure in which she alone can save the existence by exploring other universes.",
+      "release_date": "2022-03-25",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Dune: Part One",
+      "similarity_score": 0.158,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_12.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_12.jpg",
+      "vote_average": 8.0,
+      "overview": "A noble family becomes embroiled in a war for control over the galaxy's most valuable asset while its heir becomes troubled by visions of a dark futur...",
+      "release_date": "2021-10-22",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Spider-Man: Into the Spider-Verse",
+      "similarity_score": 0.142,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_13.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_13.jpg",
+      "vote_average": 8.4,
+      "overview": "Teen Miles Morales becomes the Spider-Man of his universe, and must join with five spider-powered individuals from other dimensions to stop a threat.",
+      "release_date": "2018-12-14",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Leon: The Professional",
+      "similarity_score": 0.133,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_50.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_50.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Action, Crime, Drama genre.",
+      "release_date": "1994-11-18",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Terminator 2: Judgment Day",
+      "similarity_score": 0.132,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_45.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_45.jpg",
+      "vote_average": 8.6,
+      "overview": "An acclaimed film in the Action, Sci-Fi genre.",
+      "release_date": "1991-07-03",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ]
+    }
+  ],
+  "drama_enthusiast": [
+    {
+      "id": 4,
+      "title": "Parasite",
+      "similarity_score": 0.107,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_4.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_4.jpg",
+      "vote_average": 8.5,
+      "overview": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+      "release_date": "2019-11-01",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "The Shawshank Redemption",
+      "similarity_score": 0.063,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_7.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_7.jpg",
+      "vote_average": 9.3,
+      "overview": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+      "release_date": "1994-09-23",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Fight Club",
+      "similarity_score": 0.063,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_8.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_8.jpg",
+      "vote_average": 8.8,
+      "overview": "An insomniac office worker and a devil-may-care soapmaker form an underground fight club that evolves into much more.",
+      "release_date": "1999-10-15",
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Saving Private Ryan",
+      "similarity_score": 0.038,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_44.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_44.jpg",
+      "vote_average": 8.6,
+      "overview": "An acclaimed film in the Drama, War genre.",
+      "release_date": "1998-07-24",
+      "genres": [
+        "Drama",
+        "War"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Arrival",
+      "similarity_score": 0.038,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_24.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_24.jpg",
+      "vote_average": 7.9,
+      "overview": "An acclaimed film in the Drama, Sci-Fi genre.",
+      "release_date": "2016-11-11",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 32,
+      "title": "The Departed",
+      "similarity_score": 0.038,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_32.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_32.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Crime, Drama, Thriller genre.",
+      "release_date": "2006-10-06",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Gladiator",
+      "similarity_score": 0.038,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_33.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_33.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Action, Adventure, Drama genre.",
+      "release_date": "2000-05-05",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ]
+    },
+    {
+      "id": 41,
+      "title": "The Shining",
+      "similarity_score": 0.038,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_41.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_41.jpg",
+      "vote_average": 8.4,
+      "overview": "An acclaimed film in the Drama, Horror genre.",
+      "release_date": "1980-05-23",
+      "genres": [
+        "Drama",
+        "Horror"
+      ]
+    },
+    {
+      "id": 28,
+      "title": "The Silence of the Lambs",
+      "similarity_score": 0.037,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_28.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_28.jpg",
+      "vote_average": 8.6,
+      "overview": "An acclaimed film in the Crime, Drama, Thriller genre.",
+      "release_date": "1991-02-14",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
+      "id": 38,
+      "title": "American History X",
+      "similarity_score": 0.036,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_38.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_38.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Crime, Drama genre.",
+      "release_date": "1998-10-30",
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    }
+  ],
+  "comedy_watcher": [
+    {
+      "id": 21,
+      "title": "The Grand Budapest Hotel",
+      "similarity_score": 0.354,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_21.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_21.jpg",
+      "vote_average": 8.1,
+      "overview": "An acclaimed film in the Adventure, Comedy, Crime genre.",
+      "release_date": "2014-03-28",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+      ]
+    },
+    {
+      "id": 47,
+      "title": "The Intouchables",
+      "similarity_score": 0.228,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_47.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_47.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Biography, Comedy, Drama genre.",
+      "release_date": "2011-11-02",
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Drama"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Coco",
+      "similarity_score": 0.223,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_23.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_23.jpg",
+      "vote_average": 8.4,
+      "overview": "An acclaimed film in the Animation, Adventure, Comedy genre.",
+      "release_date": "2017-11-22",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Toy Story",
+      "similarity_score": 0.222,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_27.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_27.jpg",
+      "vote_average": 8.3,
+      "overview": "An acclaimed film in the Animation, Adventure, Comedy genre.",
+      "release_date": "1995-11-22",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Back to the Future",
+      "similarity_score": 0.214,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_31.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_31.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Adventure, Comedy, Sci-Fi genre.",
+      "release_date": "1985-07-03",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Everything Everywhere All at Once",
+      "similarity_score": 0.134,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_19.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_19.jpg",
+      "vote_average": 7.9,
+      "overview": "A middle-aged Chinese immigrant is swept up into an insane adventure in which she alone can save the existence by exploring other universes.",
+      "release_date": "2022-03-25",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Parasite",
+      "similarity_score": 0.129,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_4.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_4.jpg",
+      "vote_average": 8.5,
+      "overview": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+      "release_date": "2019-11-01",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "La La Land",
+      "similarity_score": 0.126,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_16.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_16.jpg",
+      "vote_average": 8.0,
+      "overview": "While navigating their careers in Los Angeles, a pianist and an actress fall in love while attempting to reconcile their aspirations.",
+      "release_date": "2016-12-25",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ]
+    },
+    {
+      "id": 49,
+      "title": "The Pianist",
+      "similarity_score": 0.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_49.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_49.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Biography, Drama, Music genre.",
+      "release_date": "2002-09-25",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ]
+    },
+    {
+      "id": 41,
+      "title": "The Shining",
+      "similarity_score": 0.0,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_41.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_41.jpg",
+      "vote_average": 8.4,
+      "overview": "An acclaimed film in the Drama, Horror genre.",
+      "release_date": "1980-05-23",
+      "genres": [
+        "Drama",
+        "Horror"
+      ]
+    }
+  ],
+  "horror_fan": [
+    {
+      "id": 14,
+      "title": "Get Out",
+      "similarity_score": 0.258,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_14.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_14.jpg",
+      "vote_average": 7.7,
+      "overview": "A young African-American visits his white girlfriend's parents for the weekend, where his simmering uneasiness about their reception of him eventually...",
+      "release_date": "2017-02-24",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Psycho",
+      "similarity_score": 0.158,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_42.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_42.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Horror, Mystery, Thriller genre.",
+      "release_date": "1960-09-08",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Alien",
+      "similarity_score": 0.151,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_36.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_36.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Horror, Sci-Fi genre.",
+      "release_date": "1979-05-25",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 28,
+      "title": "The Silence of the Lambs",
+      "similarity_score": 0.142,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_28.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_28.jpg",
+      "vote_average": 8.6,
+      "overview": "An acclaimed film in the Crime, Drama, Thriller genre.",
+      "release_date": "1991-02-14",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
+      "id": 43,
+      "title": "The Green Mile",
+      "similarity_score": 0.116,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_43.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_43.jpg",
+      "vote_average": 8.6,
+      "overview": "An acclaimed film in the Crime, Drama, Fantasy genre.",
+      "release_date": "1999-12-10",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": 41,
+      "title": "The Shining",
+      "similarity_score": 0.097,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_41.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_41.jpg",
+      "vote_average": 8.4,
+      "overview": "An acclaimed film in the Drama, Horror genre.",
+      "release_date": "1980-05-23",
+      "genres": [
+        "Drama",
+        "Horror"
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Se7en",
+      "similarity_score": 0.095,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_46.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_46.jpg",
+      "vote_average": 8.6,
+      "overview": "An acclaimed film in the Crime, Drama, Mystery genre.",
+      "release_date": "1995-09-22",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Memento",
+      "similarity_score": 0.083,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_35.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_35.jpg",
+      "vote_average": 8.4,
+      "overview": "An acclaimed film in the Mystery, Thriller genre.",
+      "release_date": "2000-09-05",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ]
+    },
+    {
+      "id": 32,
+      "title": "The Departed",
+      "similarity_score": 0.082,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_32.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_32.jpg",
+      "vote_average": 8.5,
+      "overview": "An acclaimed film in the Crime, Drama, Thriller genre.",
+      "release_date": "2006-10-06",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Joker",
+      "similarity_score": 0.072,
+      "poster_url": "https://image.tmdb.org/t/p/w500/poster_25.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/original/backdrop_25.jpg",
+      "vote_average": 8.4,
+      "overview": "An acclaimed film in the Crime, Drama, Thriller genre.",
+      "release_date": "2019-10-04",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# CineMatch ML System Dependencies
+# Install with: pip install -r requirements.txt
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# API Requests (optional - for TMDB API fetching)
+requests>=2.31.0
+
+# Environment Variables (optional)
+python-dotenv>=1.0.0
